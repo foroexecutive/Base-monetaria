@@ -1,1 +1,2 @@
 # Base-monetaria
+Claramente resulta que mediante la expansión o contracción de la cantidad de dinero se intenta (y se logra) afectar el nivel de la actividad económica. Mediante la manipulación de los precios relativos sectoriales o funcionales se intenta (y se logra) modificar su estructura. Mediante diversos mecanismos de “creación” y “distribución» de medios de pago se intenta afectar (a veces con éxito) la “tasa de inflación”, tratando de disminuir sus efectos nocivos sobre las decisiones de los distintos agentes económicos.
